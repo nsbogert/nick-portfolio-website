@@ -108,3 +108,18 @@ body{background-image:url('/assets/paint-speckles.svg');background-size:100% 180
 .leadership-story{margin:0 0 28px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 .leadership-story h3{font-size:25px;line-height:1.2;letter-spacing:-.5px;margin:0 0 16px;color:var(--paper)}
 .art-footer{justify-content:flex-end}
+
+/* Neon Nitro: night-racer palette (hot pink + ice blue) on the shared game card. */
+.neon-nitro{background:#160f24;border:1px solid #3a2457}
+.neon-nitro .game-copy .eyebrow,.neon-nitro .game-copy h3 span{color:#ff5fc8}
+.neon-nitro .game-preview{border-color:#ff5fc8;box-shadow:12px 12px 0 #29c8ff55;transform:rotate(-1.5deg)}
+.neon-nitro .game-preview:hover{transform:rotate(0deg);box-shadow:8px 8px 0 #29c8ff88}
+.neon-nitro .game-preview img{aspect-ratio:16/10;object-fit:cover;background:#120a1c}
+.neon-nitro .arcade-top{color:#7fe3ff}
+.neon-nitro .button{gap:10px}
+.nitro-gallery{min-width:0}
+.nitro-shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.nitro-shots a{display:block;border:1px solid #4b3170;border-radius:10px;overflow:hidden;transition:border-color .2s}
+.nitro-shots a:hover{border-color:#29c8ff}
+.nitro-shots img{width:100%;aspect-ratio:16/10;object-fit:cover}
+@media(max-width:800px){.neon-nitro .game-preview{max-width:none;transform:none}}
